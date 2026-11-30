@@ -2,7 +2,7 @@
 ## Title: VendorFinder
 ## Notes: Buscá un item y te marca en el mapa el vendedor más cercano que lo vende.
 ## Author: Matias
-## Version: 0.1.1
+## Version: 0.1.2
 ## OptionalDeps: QuestieDB, Questie, HereBeDragons, TomTom
 ## SavedVariables: VendorFinderDB
 ## IconTexture: Interface\GossipFrame\VendorGossipIcon

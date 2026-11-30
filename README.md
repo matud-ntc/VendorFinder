@@ -6,18 +6,20 @@ Addon para **World of Warcraft: Forever**. Buscás un item, elegís el vendedor 
 
 ## Instalación
 
-Bajá el zip de la [última release](../../releases/latest) y descomprimilo en:
-
-```
-World of Warcraft/_forever_/Interface/AddOns/
-```
-
-Hay dos zips:
+Bajá el zip de la **[última release](https://github.com/matud-ntc/VendorFinder/releases/latest)** (no los *Source code*, que traen la carpeta con otro nombre). Hay dos:
 
 | Zip | Qué trae | Cuándo usarlo |
 |---|---|---|
-| `VendorFinder-x.y.z.zip` | solo el addon | ya tenés Questie + QuestieDB instalados (desde CurseForge) |
-| `VendorFinder-x.y.z-bundle.zip` | addon + Questie + QuestieDB | instalación desde cero |
+| `VendorFinder-x.y.z.zip` | solo el addon | ya tenés Questie instalado (desde CurseForge) |
+| `VendorFinder-x.y.z-bundle.zip` | addon + Questie + QuestieDB | no tenés Questie |
+
+Abrí el zip y arrastrá las carpetas que hay adentro a:
+
+```
+C:\Program Files (x86)\World of Warcraft\_forever_\Interface\AddOns\
+```
+
+Si usás *Extraer todo*, borrá del destino el nombre del zip que Windows agrega al final; tiene que quedar `AddOns\VendorFinder\VendorFinder.toc`. Con el bundle, si ya tenías Questie, reemplazá sus carpetas.
 
 Después **cerrá y abrí el juego** (WoW solo lee la carpeta de addons al arrancar; `/reload` no alcanza para addons nuevos).
 

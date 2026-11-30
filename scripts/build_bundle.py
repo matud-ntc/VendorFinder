@@ -23,9 +23,9 @@ ADDON_DIR = os.path.join(ROOT, "VendorFinder")
 
 QUESTIE_REPO = "https://github.com/Questie/Questie.git"
 QUESTIEDB_REPO = "https://github.com/Questie/QuestieDB.git"
-# Known-good commits (2026-11-06). Bump deliberately after testing in-game.
-QUESTIE_REF = "e7cd308ee5493be26b245c68f67a2423a4b4abcb"
-QUESTIEDB_REF = "21be34023b72cf2ec3027cb9a61a8b72a1910857"
+# Questie v12.16.0 + QuestieDB v1.1.7 (2026-11-28 bundle release). Bump deliberately after testing in-game.
+QUESTIE_REF = "63d0de362622fc565229d0658cf0c80b788d5e51"
+QUESTIEDB_REF = "01902c6c35cc09efdc41f4e731f701e63f98f67d"
 
 QUESTIE_SKIP_DIRS = {".git", ".github", ".vscode", ".dockerfiles", ".types",
                      "ExternalScripts(DONOTINCLUDEINRELEASE)", "docs", "test", "cli"}
